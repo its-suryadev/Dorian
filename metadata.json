@@ -1,0 +1,6 @@
+{
+  "name": "Dorian",
+  "description": "Atmospheric glassmorphic Hindi & Bollywood music player with dynamic album palettes, Apple Music–style synced lyrics, listening stats & history, playlists, offline downloads, and local MP3 playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
